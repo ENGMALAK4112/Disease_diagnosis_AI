@@ -1,0 +1,20 @@
+E:\سنة ثالثة\ترم اول\برمجة مرئية عملي\اكواد السي شارب\ArtificialInteligenceProject\ArtificialInteligenceProject\bin\Debug\ArtificialInteligenceProject.exe.config
+E:\سنة ثالثة\ترم اول\برمجة مرئية عملي\اكواد السي شارب\ArtificialInteligenceProject\ArtificialInteligenceProject\bin\Debug\ArtificialInteligenceProject.exe
+E:\سنة ثالثة\ترم اول\برمجة مرئية عملي\اكواد السي شارب\ArtificialInteligenceProject\ArtificialInteligenceProject\bin\Debug\ArtificialInteligenceProject.pdb
+E:\سنة ثالثة\ترم اول\برمجة مرئية عملي\اكواد السي شارب\ArtificialInteligenceProject\ArtificialInteligenceProject\obj\Debug\ArtificialInteligenceProject.csprojAssemblyReference.cache
+E:\سنة ثالثة\ترم اول\برمجة مرئية عملي\اكواد السي شارب\ArtificialInteligenceProject\ArtificialInteligenceProject\obj\Debug\ArtificialInteligenceProject.Form1.resources
+E:\سنة ثالثة\ترم اول\برمجة مرئية عملي\اكواد السي شارب\ArtificialInteligenceProject\ArtificialInteligenceProject\obj\Debug\ArtificialInteligenceProject.Properties.Resources.resources
+E:\سنة ثالثة\ترم اول\برمجة مرئية عملي\اكواد السي شارب\ArtificialInteligenceProject\ArtificialInteligenceProject\obj\Debug\ArtificialInteligenceProject.csproj.GenerateResource.cache
+E:\سنة ثالثة\ترم اول\برمجة مرئية عملي\اكواد السي شارب\ArtificialInteligenceProject\ArtificialInteligenceProject\obj\Debug\ArtificialInteligenceProject.csproj.CoreCompileInputs.cache
+E:\سنة ثالثة\ترم اول\برمجة مرئية عملي\اكواد السي شارب\ArtificialInteligenceProject\ArtificialInteligenceProject\obj\Debug\ArtificialInteligenceProject.exe
+E:\سنة ثالثة\ترم اول\برمجة مرئية عملي\اكواد السي شارب\ArtificialInteligenceProject\ArtificialInteligenceProject\obj\Debug\ArtificialInteligenceProject.pdb
+H:\سنة ثالثة\ترم ثاني\الذكاء الإصطناعي عملي\ArtificialInteligenceProject\ArtificialInteligenceProject\bin\Debug\ArtificialInteligenceProject.exe.config
+H:\سنة ثالثة\ترم ثاني\الذكاء الإصطناعي عملي\ArtificialInteligenceProject\ArtificialInteligenceProject\bin\Debug\ArtificialInteligenceProject.exe
+H:\سنة ثالثة\ترم ثاني\الذكاء الإصطناعي عملي\ArtificialInteligenceProject\ArtificialInteligenceProject\bin\Debug\ArtificialInteligenceProject.pdb
+H:\سنة ثالثة\ترم ثاني\الذكاء الإصطناعي عملي\ArtificialInteligenceProject\ArtificialInteligenceProject\obj\Debug\ArtificialInteligenceProject.csprojAssemblyReference.cache
+H:\سنة ثالثة\ترم ثاني\الذكاء الإصطناعي عملي\ArtificialInteligenceProject\ArtificialInteligenceProject\obj\Debug\ArtificialInteligenceProject.Form1.resources
+H:\سنة ثالثة\ترم ثاني\الذكاء الإصطناعي عملي\ArtificialInteligenceProject\ArtificialInteligenceProject\obj\Debug\ArtificialInteligenceProject.Properties.Resources.resources
+H:\سنة ثالثة\ترم ثاني\الذكاء الإصطناعي عملي\ArtificialInteligenceProject\ArtificialInteligenceProject\obj\Debug\ArtificialInteligenceProject.csproj.GenerateResource.cache
+H:\سنة ثالثة\ترم ثاني\الذكاء الإصطناعي عملي\ArtificialInteligenceProject\ArtificialInteligenceProject\obj\Debug\ArtificialInteligenceProject.csproj.CoreCompileInputs.cache
+H:\سنة ثالثة\ترم ثاني\الذكاء الإصطناعي عملي\ArtificialInteligenceProject\ArtificialInteligenceProject\obj\Debug\ArtificialInteligenceProject.exe
+H:\سنة ثالثة\ترم ثاني\الذكاء الإصطناعي عملي\ArtificialInteligenceProject\ArtificialInteligenceProject\obj\Debug\ArtificialInteligenceProject.pdb
